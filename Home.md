@@ -9,3 +9,5 @@ Welcome to the SIC wiki!
 
 ## Actividades
 
+git diff
+git config diff.word.textconv DIR.docx
